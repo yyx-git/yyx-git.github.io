@@ -7,27 +7,20 @@ redirect_from:
   - /about.html
 ---
 
-I'm Yaxuan Yang, a Master's student in the Department of Mechanics at Sichuan University. 
-My background in mechanics shapes how I approach atmospheric science — I tend to look for the underlying physical mechanisms first, and I bring the tools of fluid dynamics and numerical modeling to problems in tropical cyclone research.
+Hi! I'm Yaxuan Yang, a master's student in the Department of Mechanics at Sichuan University. My background is in mechanics, and my curiosity has gradually led me into the world of tropical cyclones.
 
-My research lies at the intersection of tropical cyclone dynamics, air–sea–land interaction, and geophysical fluid dynamics. I am particularly interested in how tropical cyclones interact with the Earth system — from landfall processes and Earth's rotation to the possibility of tropical cyclone control through physics-guided AI, using approaches such as reinforcement learning and machine learning.
+My long-term goal is to explore the controllability of tropical cyclones — to understand whether, how, and to what extent we can influence their evolution. I hope that by combining fundamental physics with emerging advances in artificial intelligence, we may one day find ways to mitigate the destructive impacts of these powerful storms.
 
-I am currently working on two related topics centered on landfalling tropical cyclones:
+I have a soft spot for questions that sound a little crazy at first. Sometimes, those are the ones worth pursuing.
+
+I am currently working on three related topics centered on landfalling tropical cyclones:
 
 - **Landfalling tropical cyclones perturb Earth's rotation**
+- **Moisture Sources in Landfalling Tropical Cyclones with Different Decay Rates**
 - **Reinforcement learning for pre-landfall tropical cyclone intensity modification**
-
-As a researcher, I am drawn to questions that seem counterintuitive at first but turn out to reveal something physically meaningful. I value curiosity and the courage to break new ground. I care deeply about physical understanding, yet I try to stay open to the unknown. Above all, I hope my research can be vivid and engaging — offering people a fresh way of seeing tropical cyclones, and contributing to both fundamental science and disaster mitigation.
 
 ### Research interests
 
-- Tropical cyclone dynamics and landfall processes
-- Surface–Atmosphere Interactions and Storm-Resolving Numerical Modelling
-- Machine Learning for Atmospheric Science
-
-### Methods
-
-- Numerical modeling with CM1
-- Reanalysis-based diagnosis
-- Data analysis with MATLAB and Python
-- Reinforcement learning
+- Tropical cyclone dynamics
+- Tropical cyclone modification
+- Machine learning for tropical cyclones
