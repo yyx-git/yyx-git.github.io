@@ -27,7 +27,9 @@
     {% endif %}
 
     <h2 class="archive__item-title" itemprop="headline">
-      {% if post.collection == 'publications' and post.clickable == false %}
+      {% if post.collection == 'publications' and post.article_url %}
+        <a href="{{ post.article_url }}">{{ title }}</a>
+      {% elsif post.collection == 'publications' and post.clickable == false %}
         {{ title }}
       {% elsif post.link %}
         <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
@@ -43,11 +45,13 @@
     {% if post.collection == 'teaching' %}
       <p>{{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
     {% elsif post.collection == 'publications' %}
-      {% if post.venue and post.date %}
-        <p><i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
+      {% if post.status %}
+        <p><i>{{ post.venue }}</i> ({{ post.status }})</p>
+      {% elsif post.venue and post.date %}
+        <p><i>{{ post.venue }}</i>{% if post.details %}, {{ post.details }}{% endif %}, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
       {% endif %}
       {% if post.authors %}
-        <p>Authors: {{ post.authors }}</p>
+        <p>Authors: {{ post.authors | escape | replace: "Yang, Y.", "<strong>Yang, Y.</strong>" }}</p>
       {% elsif post.citation %}
         <p>Authors: {{ post.citation }}</p>
       {% endif %}
