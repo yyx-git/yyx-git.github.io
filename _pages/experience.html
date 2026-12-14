@@ -16,6 +16,9 @@ author_profile: true
   <p><strong>{{ project.venue }}</strong><br>
     {{ project.role }} &middot; {{ project.date_text }}</p>
   <p>{{ project.summary }}</p>
-  {% if project.figure %}<img src="{{ project.figure | relative_url }}" alt="{{ project.figure_alt }}" loading="lazy">{% endif %}
+  {% if project.url == '/experience/oist_internship/' %}
+    {% assign cover = site.static_files | where: "path", "/images/oist-cover.png" | first %}
+    {% if cover %}<img src="{{ cover.path | relative_url }}" alt="Tropical cyclone landfall research at OIST" loading="lazy">{% endif %}
+  {% elsif project.figure %}<img src="{{ project.figure | relative_url }}" alt="{{ project.figure_alt }}" loading="lazy">{% endif %}
 </article>
 {% endfor %}
