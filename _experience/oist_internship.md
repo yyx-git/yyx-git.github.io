@@ -1,17 +1,22 @@
 ---
-title: "Research Intern, Fluid Mechanics Unit"
+title: "Numerical simulations of tropical cyclone landfall"
 collection: experience
 type: "Research Internship"
 permalink: /experience/oist_internship/
-venue: "Okinawa Institute of Science and Technology (OIST)"
-date_text: "October 2026 – March 2027"
 location: "Okinawa, Japan"
-excerpt: "I will join the Fluid Mechanics Unit at OIST as a research intern, where I will work on numerical simulations related to tropical cyclone dynamics and landfall processes."
+venue: "Okinawa Institute of Science and Technology (OIST)"
+role: "Research Intern, Fluid Mechanics Unit"
+date_text: "October 2026 – March 2027"
+started: "2026-10"
+summary: "This project uses numerical simulations to study how tropical cyclones evolve as they cross the coastline."
+excerpt: "This project uses numerical simulations to study how tropical cyclones evolve as they cross the coastline."
 ---
 
-I will join the Fluid Mechanics Unit at the Okinawa Institute of Science and Technology (OIST) as a research intern.
+**Research Intern, Fluid Mechanics Unit**<br>
+Okinawa Institute of Science and Technology (OIST), Okinawa, Japan<br>
+October 2026 – March 2027
 
-My research will focus on numerical simulations related to tropical cyclone dynamics and landfall processes.
+This project uses numerical simulations to study how tropical cyclones evolve as they cross the coastline.
 
 ### Research interests during the internship
 
@@ -28,4 +33,4 @@ My research will focus on numerical simulations related to tropical cyclone dyna
   style="border: none;">
 </iframe>
 
-[Open the offer letter in a new tab](/files/OIST_Offer_Letter.pdf)
+[Open the offer letter in a new tab](/files/Offer_Letter.pdf)

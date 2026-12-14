@@ -5,6 +5,13 @@ permalink: /experience/
 author_profile: true
 ---
 
-{% for post in site.experience reversed %}
-  {% include archive-single.html %}
+{% assign projects = site.experience | concat: site.portfolio | sort: "started" | reverse %}
+{% for project in projects %}
+<article>
+  <h2><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h2>
+  <p><strong>{{ project.venue }}</strong><br>
+    {{ project.role }} &middot; {{ project.date_text }}</p>
+  <p>{{ project.summary }}</p>
+  {% if project.figure %}<img src="{{ project.figure | relative_url }}" alt="{{ project.figure_alt }}" loading="lazy">{% endif %}
+</article>
 {% endfor %}

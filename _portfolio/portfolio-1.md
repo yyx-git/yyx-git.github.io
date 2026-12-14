@@ -1,8 +1,17 @@
 ---
-title: "Landfalling tropical cyclones perturb Earth‘s rotation"
-excerpt: "This project investigates how landfalling tropical cyclones perturb Earth’s rotation. We find that individual storms can induce microsecond-scale changes in length of day (ΔLOD), comparable in magnitude to those associated with major earthquakes. <br/><img src='/images/Landfall1.png'>"
+title: "Landfalling tropical cyclones perturb Earth’s rotation"
 collection: portfolio
+venue: "Sichuan University"
+role: "Master’s research"
+date_text: "October 2024 – present"
+started: "2024-10"
+figure: /images/Landfall1.png
+figure_alt: "Tropical cyclone landfall and Earth’s rotation"
+summary: "I combine reanalysis data with idealized simulations to estimate how friction between a cyclone and the land changes Earth’s rotation. Depending on the landfall angle, a storm can lengthen or shorten the day by microseconds."
+excerpt: "I combine reanalysis data with idealized simulations to estimate how friction between a cyclone and the land changes Earth’s rotation. Depending on the landfall angle, a storm can lengthen or shorten the day by microseconds."
 ---
+
+**Sichuan University** · October 2024 – present
 
 When I read that a large earthquake can alter Earth's rotation, I found myself wondering: could a typhoon do the same? It seemed unlikely — a storm, however powerful, is not a seismic rupture. But initial intuition is not always reasonable, and I decided to pursue it seriously. To investigate this, I combined an angular-momentum framework with reanalysis of historical tropical cyclones and idealized numerical simulations of landfall. This allowed me to quantify storm-induced changes in length of day (ΔLOD) and explore what controls both their magnitude and sign.
 
