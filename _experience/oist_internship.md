@@ -8,15 +8,15 @@ venue: "Okinawa Institute of Science and Technology (OIST)"
 role: "Research Intern, Fluid Mechanics Unit"
 date_text: "October 2026 – March 2027"
 started: "2026-10"
-summary: "This project uses numerical simulations to study how tropical cyclones evolve as they cross the coastline."
-excerpt: "This project uses numerical simulations to study how tropical cyclones evolve as they cross the coastline."
+summary: "I use idealized numerical simulations to investigate why tropical cyclones weaken at different rates as they move onshore despite nearly identical conditions at landfall."
+excerpt: "I use idealized numerical simulations to investigate why tropical cyclones weaken at different rates as they move onshore despite nearly identical conditions at landfall."
 ---
 
 **Research Intern, Fluid Mechanics Unit**<br>
 Okinawa Institute of Science and Technology (OIST), Okinawa, Japan<br>
 October 2026 – March 2027
 
-This project uses numerical simulations to study how tropical cyclones evolve as they cross the coastline.
+I use idealized numerical simulations to investigate why tropical cyclones weaken at different rates as they move onshore despite nearly identical conditions at landfall.
 
 ### Research interests during the internship
 
