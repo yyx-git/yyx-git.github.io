@@ -34,20 +34,3 @@ I use idealized numerical simulations to investigate why tropical cyclones weake
   {% endif %}
   <figcaption>To trace the origin of these differences, I’m running sensitivity experiments in Cloud Model 1 (CM1). I adjust the water vapor content in selected regions and track how the changes affect the rate at which each storm weakens.{% if moisture_plot %} <a href="{{ moisture_plot.path | relative_url | escape }}">View full-size figure</a>{% endif %}</figcaption>
 </figure>
-
-### Research interests during the internship
-
-- Numerical modeling of tropical cyclones
-- Tropical cyclone dynamics and landfall processes
-- Research communication in an international research environment
-
-### Offer Letter
-
-<iframe
-  src="/files/Offer_Letter.pdf"
-  width="100%"
-  height="900px"
-  style="border: none;">
-</iframe>
-
-[Open the offer letter in a new tab](/files/Offer_Letter.pdf)
