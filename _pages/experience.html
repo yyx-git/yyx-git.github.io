@@ -5,7 +5,11 @@ permalink: /experience/
 author_profile: true
 ---
 
-{% assign projects = site.experience | concat: site.portfolio | sort: "started" | reverse %}
+{% assign all_projects = site.experience | concat: site.portfolio %}
+{% assign rotation = all_projects | where: "url", "/portfolio/portfolio-1/" %}
+{% assign sst = all_projects | where: "url", "/portfolio/portfolio-2/" %}
+{% assign middle = all_projects | where_exp: "p", "p.url != '/portfolio/portfolio-1/'" | where_exp: "p", "p.url != '/portfolio/portfolio-2/'" | sort: "started" | reverse %}
+{% assign projects = rotation | concat: middle | concat: sst %}
 {% for project in projects %}
 <article>
   <h2><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h2>
