@@ -15,7 +15,7 @@ Hi! I'm Yaxuan Yang, a master's student in the Department of Mechanics at Sichua
 - Tropical cyclone modification
 - Machine learning for tropical cyclones
 
-My long-term goal is to explore the controllability of tropical cyclones — to understand whether, how, and to what extent we can influence their evolution. I hope that by combining fundamental physics with emerging advances in artificial intelligence, we may one day find ways to mitigate the destructive impacts of these powerful storms.
+My long-term goal is to explore the controllability of tropical cyclones - to understand whether, how, and to what extent we can influence their evolution. I hope that by combining fundamental physics with emerging advances in artificial intelligence, we may one day find ways to mitigate the destructive impacts of these powerful storms.
 
 I have a soft spot for questions that sound a little crazy at first. Sometimes, those are the ones worth pursuing.
 
